@@ -1,0 +1,27 @@
+:root {
+  --color-paper: #f2f7fa;
+  --color-surface: #ffffff;
+  --color-ink: #1a2830;
+  --color-brand: #2f5f73;
+  --color-accent: #3d8ea0;
+  --color-focus: #8fd6e8;
+}
+body{
+    background-color: var(--color-brand);
+    color: var(--color-brand);
+
+}
+
+h1{
+    color: blue;
+}
+h2{
+    color: brown;
+}
+p{
+    color: rgb(4, 44, 44);
+}
+
+.first-y{
+    color: blueviolet;
+}
